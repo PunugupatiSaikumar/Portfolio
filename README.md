@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sai Kumar Portfolio
 
-## Getting Started
+Modern, recruiter-focused developer portfolio built with:
 
-First, run the development server:
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app`: app shell and page composition
+- `src/components/layout`: navbar, footer, scroll progress, background effects
+- `src/components/sections`: all portfolio sections
+- `src/components/ui`: shared UI elements
+- `src/data/portfolio-data.ts`: editable profile, skills, projects, education, experience data
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Personalization Checklist
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Update `src/data/portfolio-data.ts` with:
+   - email
+   - LinkedIn
+   - education
+   - real work experience bullets
+   - any project demo links
+2. Replace resume placeholder:
+   - add PDF as `public/resume.pdf`
+   - update links in `src/components/sections/resume-section.tsx` from placeholder to `/resume.pdf`
+3. Optional: update hero titles in `src/components/sections/hero-section.tsx`
 
-## Deploy on Vercel
+## Deploy to Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push this project to a GitHub repository.
+2. Go to [Vercel](https://vercel.com/).
+3. Click **Add New Project** and import the GitHub repository.
+4. Keep default build settings (Next.js detected automatically).
+5. Click **Deploy**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Each push to your main branch will trigger a redeploy.

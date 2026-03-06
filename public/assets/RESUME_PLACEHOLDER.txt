@@ -1,0 +1,10 @@
+Resume placeholder.
+
+Replace this file by adding your actual resume PDF at:
+public/resume.pdf
+
+Then update links in:
+src/components/sections/resume-section.tsx
+
+Tip:
+- Keep filename exactly `resume.pdf` for zero-code replacement.
