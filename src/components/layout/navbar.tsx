@@ -41,14 +41,14 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-zinc-800/80 bg-[#05070f]/85 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/85 backdrop-blur-xl">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 sm:px-8">
-        <a href="#home" className="text-sm font-semibold tracking-wide text-white">
+        <a href="#home" className="text-sm font-semibold tracking-wide text-zinc-900">
           Sai Kumar
         </a>
 
         <button
-          className="inline-flex items-center justify-center rounded-md border border-white/15 p-2 text-zinc-100 md:hidden"
+          className="inline-flex items-center justify-center rounded-md border border-zinc-300 p-2 text-zinc-700 md:hidden"
           onClick={() => setOpen((prev) => !prev)}
           aria-label="Toggle menu"
         >
@@ -63,8 +63,8 @@ export function Navbar() {
                 className={cn(
                   "rounded-full px-3 py-1.5 text-sm transition-colors",
                   active === item.id
-                    ? "bg-cyan-400/20 text-cyan-200"
-                    : "text-zinc-300 hover:text-white",
+                    ? "bg-cyan-100 text-cyan-800"
+                    : "text-zinc-600 hover:text-zinc-900",
                 )}
               >
                 {item.label}
@@ -75,7 +75,7 @@ export function Navbar() {
       </nav>
 
       {open ? (
-        <div className="border-t border-zinc-800/80 px-6 py-3 md:hidden">
+        <div className="border-t border-zinc-200 px-6 py-3 md:hidden">
           <ul className="grid gap-1">
             {navItems.map((item) => (
               <li key={item.id}>
@@ -84,8 +84,8 @@ export function Navbar() {
                   className={cn(
                     "block rounded-lg px-3 py-2 text-sm transition-colors",
                     active === item.id
-                      ? "bg-cyan-400/15 text-cyan-200"
-                      : "text-zinc-300 hover:bg-zinc-900/80 hover:text-white",
+                      ? "bg-cyan-100 text-cyan-800"
+                      : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900",
                   )}
                   onClick={() => setOpen(false)}
                 >

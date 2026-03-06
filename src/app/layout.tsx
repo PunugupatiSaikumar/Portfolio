@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} bg-[#05070f] text-zinc-100 antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} bg-white text-zinc-900 antialiased`}
       >
         <ScrollProgress />
         <BackgroundEffects />

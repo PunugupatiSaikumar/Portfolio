@@ -23,8 +23,8 @@ export function ProjectsSection() {
     <SectionContainer id="projects">
       <SectionHeading
         eyebrow="Projects"
-        title="Selected engineering work"
-        description="Selected from resume projects and public GitHub repositories."
+        title="Selected AI and engineering work"
+        description="AI-first projects and backend systems selected from resume and public GitHub repositories."
       />
 
       <div className="mb-6 flex flex-wrap gap-2">
@@ -35,8 +35,8 @@ export function ProjectsSection() {
             className={cn(
               "rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
               activeFilter === filter
-                ? "border-cyan-300/40 bg-cyan-300/15 text-cyan-100"
-                : "border-white/15 text-zinc-300 hover:text-white",
+                ? "border-cyan-400 bg-cyan-100 text-cyan-900"
+                : "border-zinc-300 bg-white text-zinc-800 hover:bg-zinc-100 hover:text-zinc-900",
             )}
           >
             {filter}
@@ -52,24 +52,24 @@ export function ProjectsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ delay: index * 0.04, duration: 0.35 }}
-            className="rounded-2xl border border-zinc-800/90 bg-zinc-900/55 p-5 shadow-[0_10px_28px_rgba(0,0,0,0.28)]"
+            className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-[0_8px_24px_rgba(15,23,42,0.08)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-[0_18px_36px_rgba(15,23,42,0.16)]"
           >
             <div className="mb-3 flex items-start justify-between gap-2">
-              <h3 className="text-lg font-semibold text-white">{project.name}</h3>
+              <h3 className="text-lg font-semibold text-zinc-900">{project.name}</h3>
               {project.featured ? (
-                <span className="inline-flex items-center gap-1 rounded-full border border-cyan-400/35 bg-cyan-500/10 px-2 py-1 text-[10px] uppercase tracking-wide text-cyan-200">
+                <span className="inline-flex items-center gap-1 rounded-full border border-cyan-300 bg-cyan-50 px-2 py-1 text-[10px] uppercase tracking-wide text-cyan-800">
                   <Sparkles size={12} />
                   Featured
                 </span>
               ) : null}
             </div>
-            <p className="text-zinc-300">{project.description}</p>
-            <p className="mt-3 text-sm text-zinc-400">{project.impact}</p>
+            <p className="text-zinc-700">{project.description}</p>
+            <p className="mt-3 text-sm text-zinc-600">{project.impact}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {project.tech.map((item) => (
                 <span
                   key={item}
-                  className="rounded-full border border-white/15 bg-slate-900/60 px-3 py-1 text-xs text-zinc-200"
+                  className="rounded-full border border-zinc-300 bg-zinc-50 px-3 py-1 text-xs text-zinc-700"
                 >
                   {item}
                 </span>
@@ -97,7 +97,7 @@ export function ProjectsSection() {
                   href={project.demo}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-zinc-200 hover:text-white"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-zinc-700 hover:text-zinc-900"
                 >
                   <ExternalLink size={14} />
                   Live Demo

@@ -40,17 +40,17 @@ export type CertificationItem = {
 export const portfolioData = {
   name: "Sai Kumar Punugupati",
   shortName: "Sai Kumar",
-  title: "Software Engineer | Backend & Event-Driven Systems",
+  title: "AI-Driven Software Engineer | Backend & Full-Stack Systems",
   location: "Remote | Telangana, India",
   email: "punugupatisaikumar777@gmail.com",
   linkedin: "https://www.linkedin.com/in/sai-kumar-punugupati-788869217/",
   github: "https://github.com/PunugupatiSaikumar",
   availability: "Open to Full-Time Software Engineering roles",
   summary:
-    "Software Engineer with 2+ years of experience building scalable backend services and event-driven systems using Java, Spring Boot, SQL, and cloud-first delivery. Strong in REST microservices, testing, CI quality gates, and AI-assisted engineering workflows.",
+    "Software Engineer with 2+ years of experience building scalable backend services and AI-enabled application workflows using Java, Spring Boot, TypeScript, and SQL. I specialize in integrating AI/ML components, building reliable APIs, and shipping production-grade systems with strong testing and observability.",
   about: [
-    "I am a backend-focused software engineer who designs and ships reliable microservice features with clear API contracts, async processing, and production-ready observability. Across industry and research environments, I have delivered systems that improve release predictability, reduce regressions, and strengthen operational stability.",
-    "My engineering style combines clean object-oriented design, pragmatic performance tuning, and test-first quality practices. I am currently open to software engineering opportunities where I can contribute to high-impact, cloud-native products.",
+    "I am an AI-driven software engineer focused on building practical products where intelligent workflows improve user outcomes. My experience spans backend microservices, event-driven systems, and AI-assisted platforms for interview preparation, classification, and developer productivity.",
+    "I build systems with clean API contracts, resilient async processing, and measurable reliability. My approach combines strong engineering fundamentals with modern AI tooling to accelerate delivery without sacrificing code quality, maintainability, or operational stability.",
   ],
 };
 
@@ -106,6 +106,8 @@ export const skillCategories: SkillCategory[] = [
       "Structured Logging",
       "Cursor",
       "OpenAI/Gemini Workflows",
+      "AI-Assisted Refactoring",
+      "Prompt-Driven Test Scaffolding",
     ],
   },
 ];
@@ -152,6 +154,38 @@ export const experiences: ExperienceItem[] = [
 ];
 
 export const projects: ProjectItem[] = [
+  {
+    name: "AI Interview Platform",
+    description:
+      "Interview preparation platform leveraging AI-assisted practice, feedback loops, and structured learning paths for candidate readiness.",
+    tech: ["JavaScript", "Full-Stack Development", "AI Workflow"],
+    impact:
+      "Designed to improve interview preparation quality through interactive AI-driven workflows.",
+    github: "https://github.com/PunugupatiSaikumar/Ai-interview-platform",
+    featured: true,
+    category: "JavaScript",
+  },
+  {
+    name: "AI-Powered Interview Preparation Platform",
+    description:
+      "AI-centric preparation platform focused on helping candidates practice technical and behavioral interview scenarios.",
+    tech: ["AI Product", "Full-Stack", "Interview Workflows"],
+    impact:
+      "Built to deliver structured, repeatable interview preparation using AI-assisted experiences.",
+    github:
+      "https://github.com/PunugupatiSaikumar/AI-Powered-Interview-Preparation-Platform",
+    featured: true,
+    category: "Other",
+  },
+  {
+    name: "QuickAI Full-Stack",
+    description:
+      "Full-stack project oriented around rapid AI-powered application workflows and modern web implementation patterns.",
+    tech: ["JavaScript", "Full-Stack", "AI Features"],
+    impact: "Explores fast delivery of AI-enabled product experiences.",
+    github: "https://github.com/PunugupatiSaikumar/QuickAI-Full-Stack",
+    category: "JavaScript",
+  },
   {
     name: "Event-Driven Fulfillment Service",
     description:
@@ -201,15 +235,6 @@ export const projects: ProjectItem[] = [
     github:
       "https://github.com/PunugupatiSaikumar/Remote-First-Engineering-Productivity-Tooling",
     category: "TypeScript",
-  },
-  {
-    name: "AI Interview Platform",
-    description:
-      "Interview preparation platform leveraging AI-assisted practice to improve candidate readiness.",
-    tech: ["JavaScript", "Full-Stack Development"],
-    impact: "Improves interview practice quality through interactive preparation flows.",
-    github: "https://github.com/PunugupatiSaikumar/Ai-interview-platform",
-    category: "JavaScript",
   },
 ];
 

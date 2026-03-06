@@ -10,7 +10,7 @@ export function ResumeSection() {
         title="Resume for recruiters"
         description="Upload your latest PDF to `public/resume.pdf` to activate these links."
       />
-      <div className="flex flex-wrap gap-4 rounded-2xl border border-zinc-800/90 bg-zinc-900/55 p-6 shadow-[0_10px_28px_rgba(0,0,0,0.28)]">
+      <div className="flex flex-wrap gap-4 rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_8px_24px_rgba(15,23,42,0.08)] transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-200 hover:shadow-[0_14px_30px_rgba(15,23,42,0.14)]">
         <a
           href="/SaikumarResume.pdf"
           target="_blank"
@@ -22,7 +22,7 @@ export function ResumeSection() {
         <a
           href="/SaikumarResume.pdf"
           download
-          className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-zinc-100 hover:bg-white/10"
+          className="inline-flex items-center gap-2 rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-800 hover:bg-zinc-100"
         >
           <Download size={16} />
           Download PDF
